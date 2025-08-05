@@ -1,0 +1,44 @@
+# Configuración del archivo hosts para pruebas locales
+# Agregar estas líneas al archivo C:\Windows\System32\drivers\etc\hosts (Windows)
+# o /etc/hosts (Linux/Mac)
+
+# Obtener la IP del cluster de Kubernetes
+# kubectl get nodes -o wide
+
+# Ejemplo (reemplazar con la IP real de tu cluster):
+# 192.168.1.100 eureka.local
+# 192.168.1.100 api.local
+# 192.168.1.100 publicaciones.local
+# 192.168.1.100 catalogo.local
+# 192.168.1.100 notificaciones.local
+# 192.168.1.100 sincronizacion.local
+
+# Para desarrollo local con minikube:
+# minikube ip
+# 192.168.49.2 eureka.local
+# 192.168.49.2 api.local
+# 192.168.49.2 publicaciones.local
+# 192.168.49.2 catalogo.local
+# 192.168.49.2 notificaciones.local
+# 192.168.49.2 sincronizacion.local
+
+# Para Docker Desktop:
+# 127.0.0.1 eureka.local
+# 127.0.0.1 api.local
+# 127.0.0.1 publicaciones.local
+# 127.0.0.1 catalogo.local
+# 127.0.0.1 notificaciones.local
+# 127.0.0.1 sincronizacion.local
+
+# ==========================================
+# CONFIGURACIÓN ESPECÍFICA PARA TU MINIKUBE
+# ==========================================
+# Tu IP de minikube: 192.168.49.2
+# 
+# Agregar estas líneas a C:\Windows\System32\drivers\etc\hosts:
+192.168.49.2 eureka.local
+192.168.49.2 api.local
+192.168.49.2 publicaciones.local
+192.168.49.2 catalogo.local
+192.168.49.2 notificaciones.local
+192.168.49.2 sincronizacion.local 
